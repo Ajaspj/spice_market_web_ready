@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="/spice_market_web_ready/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+
+  <meta
+    name="description"
+    content="Spice Market - live spice auction and market prices."
+  >
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0"
+  >
+
+  <meta name="theme-color" content="#356B3D">
+
+  <meta
+    name="mobile-web-app-capable"
+    content="yes"
+  >
+
+  <meta
+    name="apple-mobile-web-app-capable"
+    content="yes"
+  >
+
+  <meta
+    name="apple-mobile-web-app-status-bar-style"
+    content="default"
+  >
+
+  <meta
+    name="apple-mobile-web-app-title"
+    content="Spice Market"
+  >
+
+  <!-- Apple Touch Icon -->
+  <link
+    rel="apple-touch-icon"
+    href="icons/Icon-192.png"
+  >
+
+  <!-- Favicon -->
+  <link
+    rel="icon"
+    type="image/png"
+    href="favicon.png"
+  >
+
+  <!-- Page Title -->
+  <title>Spice Market</title>
+
+  <!-- PWA Manifest -->
+  <link
+    rel="manifest"
+    href="manifest.json"
+  >
+
+  <style>
+    html,
+    body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      background: #F5F7F2;
+    }
+
+    body {
+      overflow: hidden;
+    }
+
+    #loading {
+      position: fixed;
+      inset: 0;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+      font-size: 18px;
+      font-weight: 600;
+
+      color: #356B3D;
+      background: #F5F7F2;
+
+      z-index: 9999;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Initial loading message -->
+  <div id="loading">
+    Loading Spice Market…
+  </div>
+
+  <!-- Remove initial loader after Flutter renders -->
+  <script>
+    window.addEventListener(
+      'flutter-first-frame',
+      function () {
+        const loading =
+          document.getElementById('loading');
+
+        if (loading) {
+          loading.remove();
+        }
+      }
+    );
+  </script>
+
+  <!-- Flutter Web -->
+  <script
+    src="flutter_bootstrap.js"
+    async>
+  </script>
+
+</body>
+</html>
